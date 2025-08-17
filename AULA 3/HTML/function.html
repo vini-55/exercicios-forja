@@ -1,0 +1,67 @@
+<html>
+  <head>
+    <script type = "text/javascript">
+      
+      debugger;      
+      
+      var minhaContaCorrente = 0;
+        
+
+        //Ação
+        function saque (minhaContaCorrente, valorSacado){
+          
+          var valorAposSaque = minhaContaCorrente - valorSacado;
+         
+          if (valorAposSaque >= 0){
+           return  valorAposSaque;
+          }
+
+
+            else {
+           
+              console.log("Você não pode sacar esse valor por que seu saldo acabou.");
+              
+          }
+          
+        }
+
+        function depositar(minhaContaCorrente, valorDeposito){
+
+          minhaContaCorrente = minhaContaCorrente + valorDeposito;
+          return minhaContaCorrente + valorDeposito;
+        }
+
+        var minhaContaCorrente = depositar (0,150);
+
+        console.log ("O valor da minha conta corrente é " +minhaContaCorrente);
+
+        depositar(150);
+        depositar(150);
+        depositar(200);
+        depositar(500);
+        depositar(150);
+        depositar(8500);
+        saque(50);
+        saque(100);
+        saque(1300);
+        saque(10000);
+
+
+
+
+
+
+
+
+
+        console.log("O valor na minha conta corrente é: R$" + minhaContaCorrente);
+
+
+
+
+
+
+
+      </script>
+  </head>
+</html>
